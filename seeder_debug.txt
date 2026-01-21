@@ -1,0 +1,3 @@
+Seeder Failed!
+Error: SQLSTATE[23000]: Integrity constraint violation: 19 UNIQUE constraint failed: product_categories.code (Connection: sqlite, SQL: update "product_categories" set "code" = DRBI-COMPOS, "updated_at" = 2025-12-16 10:41:59 where "id" = 14)
+File: C:\laragon\www\hitech-pms\vendor\laravel\framework\src\Illuminate\Database\Connection.php on line 821

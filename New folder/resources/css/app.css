@@ -1,0 +1,212 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Hi Tech Group - Production Management System */
+/* Premium Industrial Design Theme */
+
+@layer base {
+    :root {
+        /* Hi Tech Brand Colors - Industrial Blue Theme */
+        --hitech-primary: 210 100% 45%;
+        --hitech-primary-light: 210 100% 55%;
+        --hitech-primary-dark: 210 100% 35%;
+        --hitech-accent: 45 100% 50%;
+        --hitech-success: 145 72% 40%;
+        --hitech-warning: 38 92% 50%;
+        --hitech-danger: 0 72% 51%;
+
+        /* Dark Theme Base */
+        --bg-primary: 222 47% 11%;
+        --bg-secondary: 217 33% 17%;
+        --bg-card: 215 28% 17%;
+        --bg-elevated: 213 27% 20%;
+
+        --text-primary: 210 40% 98%;
+        --text-secondary: 215 20% 65%;
+        --text-muted: 215 16% 47%;
+
+        --border-color: 215 27% 25%;
+    }
+}
+
+@layer components {
+
+    /* Stats Card */
+    .stat-card {
+        @apply bg-gradient-to-br from-slate-800 to-slate-900 rounded-2xl p-6 border border-slate-700/50;
+        @apply shadow-xl shadow-black/20 backdrop-blur-sm;
+        @apply hover:border-blue-500/30 transition-all duration-300;
+    }
+
+    .stat-card-value {
+        @apply text-4xl font-bold bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent;
+    }
+
+    .stat-card-label {
+        @apply text-sm text-slate-400 uppercase tracking-wider mt-2;
+    }
+
+    /* Module Cards */
+    .module-card {
+        @apply relative overflow-hidden rounded-2xl p-6;
+        @apply bg-gradient-to-br from-slate-800/80 to-slate-900/80;
+        @apply border border-slate-700/50 backdrop-blur-xl;
+        @apply hover:scale-[1.02] hover:shadow-2xl hover:shadow-blue-500/10;
+        @apply transition-all duration-300 cursor-pointer;
+    }
+
+    .module-card::before {
+        content: '';
+        @apply absolute inset-0 bg-gradient-to-br from-blue-500/5 to-transparent opacity-0;
+        @apply transition-opacity duration-300;
+    }
+
+    .module-card:hover::before {
+        @apply opacity-100;
+    }
+
+    /* Primary Button */
+    .btn-primary {
+        @apply px-6 py-3 rounded-xl font-semibold text-white;
+        @apply bg-gradient-to-r from-blue-600 to-blue-700;
+        @apply hover:from-blue-500 hover:to-blue-600;
+        @apply shadow-lg shadow-blue-500/25;
+        @apply transition-all duration-300 hover:scale-105;
+    }
+
+    .btn-secondary {
+        @apply px-6 py-3 rounded-xl font-semibold;
+        @apply bg-slate-700 text-white hover:bg-slate-600;
+        @apply transition-all duration-300;
+    }
+
+    .btn-success {
+        @apply px-6 py-3 rounded-xl font-semibold text-white;
+        @apply bg-gradient-to-r from-emerald-600 to-emerald-700;
+        @apply hover:from-emerald-500 hover:to-emerald-600;
+        @apply shadow-lg shadow-emerald-500/25;
+        @apply transition-all duration-300;
+    }
+
+    .btn-danger {
+        @apply px-6 py-3 rounded-xl font-semibold text-white;
+        @apply bg-gradient-to-r from-red-600 to-red-700;
+        @apply hover:from-red-500 hover:to-red-600;
+        @apply shadow-lg shadow-red-500/25;
+        @apply transition-all duration-300;
+    }
+
+    /* Status Badges */
+    .badge {
+        @apply px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider;
+    }
+
+    .badge-pending {
+        @apply bg-amber-500/20 text-amber-400 border border-amber-500/30;
+    }
+
+    .badge-approved {
+        @apply bg-emerald-500/20 text-emerald-400 border border-emerald-500/30;
+    }
+
+    .badge-rejected {
+        @apply bg-red-500/20 text-red-400 border border-red-500/30;
+    }
+
+    .badge-verified {
+        @apply bg-blue-500/20 text-blue-400 border border-blue-500/30;
+    }
+
+    /* Input Fields */
+    .input-field {
+        @apply w-full px-4 py-3 rounded-xl;
+        @apply bg-slate-800 border border-slate-700;
+        @apply text-white placeholder-slate-500;
+        @apply focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20;
+        @apply transition-all duration-200;
+    }
+
+    /* Sidebar Navigation */
+    .nav-item {
+        @apply flex items-center gap-3 px-4 py-3 rounded-xl;
+        @apply text-slate-400 hover:text-white;
+        @apply hover:bg-slate-800/50 transition-all duration-200;
+    }
+
+    .nav-item.active {
+        @apply bg-blue-600/20 text-blue-400 border-l-4 border-blue-500;
+    }
+
+    /* Data Table */
+    .data-table {
+        @apply w-full text-left;
+    }
+
+    .data-table th {
+        @apply px-4 py-3 text-xs font-semibold uppercase tracking-wider text-slate-400;
+        @apply border-b border-slate-700;
+    }
+
+    .data-table td {
+        @apply px-4 py-4 text-slate-300 border-b border-slate-800;
+    }
+
+    .data-table tr:hover td {
+        @apply bg-slate-800/50;
+    }
+}
+
+/* Glassmorphism Effect */
+.glass {
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Gradient Text */
+.gradient-text {
+    background: linear-gradient(135deg, #3b82f6 0%, #06b6d4 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Animated Background */
+.animated-bg {
+    background: linear-gradient(-45deg, #0f172a, #1e293b, #0f172a, #1e3a5f);
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Pulse Animation for Alerts */
+@keyframes pulse-soft {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.7;
+    }
+}
+
+.pulse-alert {
+    animation: pulse-soft 2s ease-in-out infinite;
+}

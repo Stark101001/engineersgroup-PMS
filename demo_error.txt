@@ -1,0 +1,3 @@
+Seeder Failed!
+Error: SQLSTATE[HY000]: General error: 1 table gate_verifications has no column named work_order_id (Connection: sqlite, SQL: insert into "gate_verifications" ("work_order_id", "security_id", "verification_status", "verification_date", "remarks", "updated_at", "created_at") values (22, 10, verified, 2025-12-16 11:21:22, Vehicle verified and exited., 2025-12-16 11:21:22, 2025-12-16 11:21:22))
+File: C:\laragon\www\hitech-pms\vendor\laravel\framework\src\Illuminate\Database\Connection.php on line 826

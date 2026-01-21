@@ -1,0 +1,234 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================
+   ENGINEERS GROUP - PROFESSIONAL 3D DESIGN
+   ============================================ */
+
+@layer base {
+    :root {
+        --hitech-primary: #1A8CBA;
+        --hitech-primary-dark: #147099;
+        --hitech-accent: #F58220;
+        --hitech-success: #10B981;
+        --hitech-warning: #F59E0B;
+        --hitech-danger: #EF4444;
+    }
+
+    body {
+        @apply bg-[#F0F4F8];
+    }
+}
+
+@layer components {
+
+    /* 3D Stat Cards */
+    .stat-card {
+        @apply bg-white rounded-2xl p-5 transition-all duration-300;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06), 0 10px 20px -5px rgba(26, 140, 186, 0.1);
+    }
+
+    .stat-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05), 0 20px 40px -10px rgba(26, 140, 186, 0.15);
+    }
+
+    .stat-card-value {
+        @apply text-3xl font-bold text-gray-800;
+    }
+
+    .stat-card-label {
+        @apply text-sm text-gray-500 mt-1;
+    }
+
+    .stat-card-icon {
+        @apply w-12 h-12 rounded-xl flex items-center justify-center shadow-lg;
+    }
+
+    .icon-box {
+        @apply w-12 h-12 rounded-xl bg-gray-50 flex items-center justify-center text-gray-600 shadow-sm border border-gray-100 transition-transform duration-300;
+    }
+
+    .stat-card:hover .icon-box {
+        @apply scale-110 shadow-md bg-white text-[#1A8CBA];
+    }
+
+    .icon-box-lg {
+        @apply w-16 h-16 rounded-2xl bg-white/10 flex items-center justify-center text-white backdrop-blur-sm shadow-inner;
+    }
+
+    /* 3D Content Cards */
+    .content-card {
+        @apply bg-white rounded-2xl overflow-hidden transition-all duration-300;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    }
+
+    .content-card:hover {
+        box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    }
+
+    .content-card-header {
+        @apply flex items-center justify-between px-5 py-4 border-b border-gray-100 bg-gradient-to-r from-gray-50 to-white;
+    }
+
+    .content-card-title {
+        @apply text-base font-semibold text-gray-800 flex items-center gap-2;
+    }
+
+    .content-card-body {
+        @apply p-5;
+    }
+
+    /* 3D Buttons */
+    .btn-primary {
+        @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-medium text-white rounded-xl transition-all duration-200;
+        background: linear-gradient(135deg, #1A8CBA 0%, #147099 100%);
+        box-shadow: 0 4px 14px 0 rgba(26, 140, 186, 0.4);
+    }
+
+    .btn-primary:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 6px 20px 0 rgba(26, 140, 186, 0.5);
+    }
+
+    .btn-accent {
+        @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-medium text-white rounded-xl transition-all duration-200;
+        background: linear-gradient(135deg, #F58220 0%, #E06B10 100%);
+        box-shadow: 0 4px 14px 0 rgba(245, 130, 32, 0.4);
+    }
+
+    .btn-accent:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 6px 20px 0 rgba(245, 130, 32, 0.5);
+    }
+
+    .btn-success {
+        @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-medium text-white rounded-xl transition-all duration-200;
+        background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+        box-shadow: 0 4px 14px 0 rgba(16, 185, 129, 0.4);
+    }
+
+    .btn-success:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 6px 20px 0 rgba(16, 185, 129, 0.5);
+    }
+
+    .btn-danger {
+        @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-medium text-white rounded-xl transition-all duration-200;
+        background: linear-gradient(135deg, #EF4444 0%, #DC2626 100%);
+        box-shadow: 0 4px 14px 0 rgba(239, 68, 68, 0.4);
+    }
+
+    .btn-danger:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 6px 20px 0 rgba(239, 68, 68, 0.5);
+    }
+
+    .btn-secondary {
+        @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-medium text-gray-700 bg-white rounded-xl transition-all duration-200;
+        box-shadow: 0 2px 8px 0 rgba(0, 0, 0, 0.1);
+    }
+
+    .btn-secondary:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.15);
+    }
+
+    /* Badges */
+    .badge {
+        @apply inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold;
+    }
+
+    .badge-pending {
+        @apply bg-amber-100 text-amber-700;
+    }
+
+    .badge-approved {
+        @apply bg-emerald-100 text-emerald-700;
+    }
+
+    .badge-rejected {
+        @apply bg-red-100 text-red-700;
+    }
+
+    .badge-info {
+        @apply bg-blue-100 text-blue-700;
+    }
+
+    /* Input Fields - 3D */
+    .input-field {
+        @apply w-full px-4 py-3 text-sm text-gray-700 bg-white border border-gray-200 rounded-xl;
+        @apply focus:border-[#1A8CBA] focus:ring-4 focus:ring-[#1A8CBA]/10 focus:outline-none transition-all;
+        box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.02);
+    }
+
+    /* Data Table */
+    .data-table {
+        @apply w-full;
+    }
+
+    .data-table th {
+        @apply px-5 py-4 text-left text-xs font-semibold text-gray-500 uppercase tracking-wider bg-gray-50/80;
+    }
+
+    .data-table td {
+        @apply px-5 py-4 text-sm text-gray-600;
+    }
+
+    .data-table tbody tr {
+        @apply border-b border-gray-50 transition-colors;
+    }
+
+    .data-table tbody tr:hover {
+        @apply bg-[#1A8CBA]/5;
+    }
+
+    /* Welcome Banner - 3D */
+    .welcome-banner {
+        @apply rounded-2xl p-6 text-white mb-6;
+        background: linear-gradient(135deg, #1A8CBA 0%, #147099 100%);
+        box-shadow: 0 10px 40px -10px rgba(26, 140, 186, 0.5);
+    }
+
+    /* Module Card */
+    .module-card {
+        @apply bg-white rounded-2xl p-5 cursor-pointer transition-all duration-300;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    }
+
+    .module-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 20px 40px -10px rgba(26, 140, 186, 0.2);
+    }
+
+    /* List Item - 3D */
+    .list-item {
+        @apply p-4 bg-gray-50 rounded-xl transition-all duration-200;
+    }
+
+    .list-item:hover {
+        @apply bg-white;
+        box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.1);
+        transform: translateX(4px);
+    }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #E5E7EB;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #9CA3AF;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #6B7280;
+}
